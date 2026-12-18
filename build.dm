@@ -1,0 +1,77 @@
+mob/build/verb
+	Grass()//in this example we are just making a verb for each turf.
+		set category = "Build"//ill call this verb build just so that you can find it in the panels
+		new/turf/grass(usr.loc)
+	Walls()
+		set category = "Build"
+		switch(input("What would you like to build?","Build Wall") in list("Wall","WallEdge"))
+			if("WallEdge")
+				new/turf/walledge(usr.loc)
+			if("Wall")
+				new/turf/wallnew(usr.loc)
+			if("WallDark")
+				new/turf/walldark(usr.loc)
+	Water()
+		set category = "Build"
+		new/turf/water(usr.loc)
+	Flooring()
+		set category = "Build"
+		switch(input("What would you like to build?","Build Flooring") in list("Carpet","WoodFloor"))
+			if("Carpet")
+				new/turf/carpet(usr.loc)
+			if("WoodFloor")
+				new/turf/floor(usr.loc)
+	Tile()
+		set category = "Build"
+		new/turf/tile(usr.loc)
+	Chairs()
+		set category = "Build"
+		switch(input("What would you like to build?","Build Chair") in list("Stool","Chair_left","Chair_right","Chair_up","Chair_down"))
+			if("Stool")
+				new /obj/stool(usr.loc)
+			if("Chair_left")
+				new /obj/chair/left(usr.loc)
+			if("Chair_right")
+				new /obj/chair/right(usr.loc)
+			if("Chair_up")
+				new /obj/chair/up(usr.loc)
+			if("Chair_down")
+				new /obj/chair/down(usr.loc)
+
+	Beds()
+		set category = "Build"
+		switch(input("What would you like to build?","Build Bed") in list("Chair_left","Chair_right"))
+			if("Chair_left")
+				new /obj/bed/left(usr.loc)
+			if("Chair_right")
+				new /obj/bed/right(usr.loc)
+
+	Funiture()
+		set category = "Build"
+		switch(input("What would you like to build?","Build Funiture") in list("Bookshelf","Drawers","TableL","TableM","TableR"))
+			if("Bookshelf")
+				new /obj/funiture/book(usr.loc)
+			if("Drawers")
+				new /obj/funiture/draw(usr.loc)
+			if("TableR")
+				new /obj/funiture/tabler(usr.loc)
+			if("TableM")
+				new /obj/funiture/tablem(usr.loc)
+			if("TableL")
+				new /obj/funiture/tablel(usr.loc)
+
+	Others()
+		set category = "Build"
+		switch(input("What would you like to build?","Build Other") in list("CounterUp","CounterDown","CounterUDM","CounterLeft","CounterRight","CounterLRM"))
+			if("CounterUp")
+				new /obj/counterup(usr.loc)
+			if("CounterDown")
+				new /obj/counterdown(usr.loc)
+			if("CounterUDM")
+				new /obj/counterudm(usr.loc)
+			if("CounterLeft")
+				new /obj/counterleft(usr.loc)
+			if("CounterRight")
+				new /obj/counterright(usr.loc)
+			if("CounterLRM")
+				new /obj/counterlrm(usr.loc)

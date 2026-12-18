@@ -1,0 +1,41 @@
+// DM Environment file for Tips Cheats And Codes Chat.dme.
+// All manual changes should be made outside the BEGIN_ and END_ blocks.
+// New source code should be placed in .dm files: choose File/New --> Code File.
+
+// BEGIN_INTERNALS
+/*
+FILE: counter.dmi
+DIR:
+MAP_ICON_TYPE: 0
+AUTO_FILE_DIR: ON
+*/
+// END_INTERNALS
+// BEGIN_FILE_DIR
+#define FILE_DIR .
+// END_FILE_DIR
+
+// BEGIN_PREFERENCES
+// END_PREFERENCES
+
+// BEGIN_INCLUDE
+#include "ban.dm"
+#include "build.dm"
+#include "dating.dm"
+#include "datted to.dm"
+#include "face.dm"
+#include "GM Skills.dm"
+#include "GM.dm"
+#include "login2.dm"
+#include "marry.dm"
+#include "mobs.dm"
+#include "obj.dm"
+#include "OverlayUnderlay.dm"
+#include "Police.dm"
+#include "rewards.dm"
+#include "special speak.dm"
+#include "TCACC.dm"
+#include "turfs.dm"
+#include "turfs2.dm"
+#include "verbs.dm"
+#include "map.dmp"
+// END_INCLUDE
